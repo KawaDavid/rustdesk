@@ -471,7 +471,7 @@ class MyTheme {
   static ThemeData darkTheme = ThemeData(
     useMaterial3: false,
     brightness: Brightness.dark,
-    hoverColor: Color.fromARGB(55, 38, 18, 60),
+    hoverColor: Color.fromARGB(255, 38, 18, 60),
     scaffoldBackgroundColor: Color(0xFF0D0118),
     dialogBackgroundColor: Color(0xFF0D0118),
     appBarTheme: AppBarTheme(
